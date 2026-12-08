@@ -98,7 +98,7 @@ export const DEFAULT_PARAMS: Params = {
   lateMaxRunupBps: 100000,
   lateRiseBps: 11000,
   lateMinRealSol: 10_000_000_000n,
-  lateStake: 200_000_000n,
+  lateStake: 250_000_000n,
   lateSlBps: 1500,
   lateTrailArmBps: 3000,
   lateTrailBps: 3000,
